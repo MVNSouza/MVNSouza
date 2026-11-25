@@ -2,8 +2,7 @@
 
 Olá! <img src="https://komarev.com/ghpvc/?username=MVNSouza" alt="MVNSouza" />
 
-- Estudante de Análise e Desenvolvimento de Sistemas no Instituto Federal do Ceará (IFCE)
-  - Atualmente no 4º semestre
+- Análise e Desenvolvimento de Sistemas no Instituto Federal do Ceará (IFCE)
 - Desenvolvedor Full-stack & Mobile
 - Focado no momento na stack Front-end
 
